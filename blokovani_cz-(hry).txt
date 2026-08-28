@@ -1,6 +1,6 @@
 # CZ+SK-filtr_blokovani_cz-(LIGHT).txt
-# VERZE 2025-04-18 11:45
-# 
+# VERZE 2026-08-28 22:50
+#
 #
 # WEB: https://blokovani.cz
 #
@@ -55,3 +55,24 @@
 ||wotblitz.com^
 ! Wargaming / WoT / WoWS (původně v Hry ve vašem seznamu)
 ||wotpub.com^
+
+! ================================
+! Gaijin Entertainment (War Thunder a další hry stejné firmy)
+! ================================
+
+! Gaijin Entertainment - firemní web
+||gaijinent.com^
+! Gaijin Entertainment - účty, launcher, obchod, CDN (store., community., support., my., cdn. atd.)
+||gaijin.net^
+! War Thunder (Gaijin Entertainment)
+||warthunder.com^
+! Crossout (Gaijin Entertainment / Targem Games)
+||crossout.net^
+! Enlisted (Gaijin Entertainment)
+||enlisted.net^
+! Star Conflict (Gaijin Entertainment)
+||star-conflict.com^
+! CRSED: Cuisine Royale (Gaijin Entertainment)
+||crsed.net^
+! Active Matter (Gaijin Entertainment)
+||activematter.game^
