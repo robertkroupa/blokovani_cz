@@ -57,7 +57,7 @@
 ||norton.com^
 
 ! ===== Streamování videa =====
-||bombuj.si^
+# ||bombuj.si^
 ||kukaj.to^
 ||prehraj.to^
 ||prehrajto.cz^
