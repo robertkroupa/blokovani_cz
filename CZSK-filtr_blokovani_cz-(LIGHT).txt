@@ -1,124 +1,84 @@
-# CZ+SK-filtr_blokovani_cz-(LIGHT).txt
-# VERZE 2025-04-18 11:45
-# 
-#
-# WEB: https://blokovani.cz
-#
-#
-# STAŽENÍ NA:
-# https://raw.githubusercontent.com/robertkroupa/blokovani_cz/refs/heads/main/CZSK-filtr_blokovani_cz-(LIGHT).txt
+! Title: CZ+SK-filtr_blokovani_cz (LIGHT)
+! Description: Lehký CZ/SK filtr.
+! Version: 2026-12-19 13:15
+! Homepage: https://blokovani.cz
+! Download: https://raw.githubusercontent.com/robertkroupa/blokovani_cz/refs/heads/main/CZSK-filtr_blokovani_cz-(LIGHT).txt
+! Syntax: AdBlock (AdGuard Home)
+!
 
-! ================================
-! Nespecifikované / nutno ručně zařadit
-! ================================
-
-! Soubor: blokovani_cz-(LIGHT).txt
-! Zdroj: konsolidace vašich 4 vstupních souborů (duplicitní položky odstraněny).
-! Syntaxe:
-!   - blokace:   ||domena.tld^   (nebo s cestou, pokud jste ji tak uvedl)
-!   - výjimka:   @@||domena.tld^
-!   - komentář:  řádky začínající ! nebo #
-! Každá položka níže má svůj komentář na řádku nad pravidlem.
-
-! IP z vašeho seznamu (ponecháno k ručnímu rozhodnutí)
-34.98.110.65
-! Položka k ručnímu roztřídění
+! ===== Zpravodajství a publicistika =====
 ||aktualne.cz^
-! Položka k ručnímu roztřídění
-||autosalon.tv^
-! Položka k ručnímu roztřídění
-||avast.com^
-! Položka k ručnímu roztřídění
-||avcdn.net^
-! Položka k ručnímu roztřídění
-||baidu.com^
-! Položka k ručnímu roztřídění
-||bing.com^
-! Položka k ručnímu roztřídění
-||bombuj.si^
-! Položka k ručnímu roztřídění
-||cc.cz^
-! Položka k ručnímu roztřídění
 ||ceskenoviny.cz^
-! Položka k ručnímu roztřídění
 ||cnn.iprima.cz^
-! Položka k ručnímu roztřídění
 ||denikn.cz^
-! Položka k ručnímu roztřídění
 ||dotyk.cz^
-! Položka k ručnímu roztřídění
 ||echo24.cz^
-! Položka k ručnímu roztřídění
-||extra.cz^
-! Položka k ručnímu roztřídění
 ||forum24.cz^
-! Položka k ručnímu roztřídění
-||garaz.cz^
-! Položka k ručnímu roztřídění
-||google.ru^
-! Položka k ručnímu roztřídění
 ||hn.cz^
-! Položka k ručnímu roztřídění
 ||idnes.cz^
-! Položka k ručnímu roztřídění
 ||ihned.cz^
-! Položka k ručnímu roztřídění
-||iprima.cz^
-! Položka k ručnímu roztřídění
-||izatcloud.net^
-! Položka k ručnímu roztřídění
-||kukaj.to^
-! Položka k ručnímu roztřídění
 ||kverulant.org^
-! Položka k ručnímu roztřídění
-||lifee.cz^
-! Položka k ručnímu roztřídění
-||nastartu.cz^
-! Položka k ručnímu roztřídění
-||norton.com^
-! Položka k ručnímu roztřídění
-||nova.cz^
-! Položka k ručnímu roztřídění
 ||novinky.cz^
-! Položka k ručnímu roztřídění
-||pametnaroda.cz^
-! Položka k ručnímu roztřídění
-||pixelgunserver.com^
-! Položka k ručnímu roztřídění
-||pornhub.com^
-! Položka k ručnímu roztřídění
-||prehraj.to^
-! Položka k ručnímu roztřídění
-||prehrajto.cz^
-! Položka k ručnímu roztřídění
-||prozeny.cz^
-! Položka k ručnímu roztřídění
-||qq.com^
-! Položka k ručnímu roztřídění
-||securitymagazin.cz^
-! Položka k ručnímu roztřídění
-||seznam.cz^
-! Položka k ručnímu roztřídění
 ||seznamzpravy.cz^
-! Položka k ručnímu roztřídění
-||sg-dr.intlgame.com^
-! Položka k ručnímu roztřídění
-||sport.cz^
-! Položka k ručnímu roztřídění
-||stream.cz^
-! Položka k ručnímu roztřídění
-||super.cz^
-! Položka k ručnímu roztřídění
-||taobao.com^
-! Položka k ručnímu roztřídění
-||taqbom.com^
-! Položka k ručnímu roztřídění
-||videovai.xyz^
-! Položka k ručnímu roztřídění
-||vlasta.cz^
-! Položka k ručnímu roztřídění
 ||voxpot.cz^
-! Položka k ručnímu roztřídění
-||xmllover.com^
-! Položka k ručnímu roztřídění
+||cc.cz^
+||securitymagazin.cz^
+||pametnaroda.cz^
+
+! ===== Seznam a portály =====
+||seznam.cz^
+||stream.cz^
+||sport.cz^
+||nastartu.cz^
+
+! ===== Televize =====
+||iprima.cz^
+||nova.cz^
+
+! ===== Lifestyle a bulvár =====
+||extra.cz^
+||super.cz^
+||prozeny.cz^
+||vlasta.cz^
+||lifee.cz^
+
+! ===== Auto =====
+||autosalon.tv^
+||garaz.cz^
+
+! ===== Vyhledávače =====
+||bing.com^
+||google.ru^
+||baidu.com^
+
+! ===== Antiviry =====
+||avast.com^
+||avcdn.net^
+||norton.com^
+
+! ===== Streamování videa =====
+||bombuj.si^
+||kukaj.to^
+||prehraj.to^
+||prehrajto.cz^
+||videovai.xyz^
+
+! ===== Obsah pro dospělé =====
+||pornhub.com^
 ||xvideos.com^
+
+! ===== Čínské služby =====
+||qq.com^
+||taobao.com^
+
+! ===== Hry =====
+||pixelgunserver.com^
+||sg-dr.intlgame.com^
+
+! ===== Ostatní =====
+||izatcloud.net^
+||taqbom.com^
+||xmllover.com^
+
+! ===== IP adresa (blokuje DNS odpovědi s touto adresou) =====
+34.98.110.65

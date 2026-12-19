@@ -1,78 +1,46 @@
-# CZ+SK-filtr_blokovani_cz-(LIGHT).txt
-# VERZE 2026-08-28 22:50
-#
-#
-# WEB: https://blokovani.cz
-#
-#
-# STAŽENÍ NA:
-# https://raw.githubusercontent.com/robertkroupa/blokovani_cz/refs/heads/main/blokovani_cz-(hry).txt
-! ================================
-! Herní servery a platformy
-! ================================
+! Title: blokovani_cz (hry)
+! Description: Herní servery a platformy.
+! Version: 2026-12-19 13:15
+! Homepage: https://blokovani.cz
+! Download: https://raw.githubusercontent.com/robertkroupa/blokovani_cz/refs/heads/main/blokovani_cz-(hry).txt
+! Syntax: AdBlock (AdGuard Home)
+!
 
-! Soubor: blokovani_cz-(Hry).txt
-! Zdroj: konsolidace vašich 4 vstupních souborů (duplicitní položky odstraněny).
-! Syntaxe:
-!   - blokace:   ||domena.tld^   (nebo s cestou, pokud jste ji tak uvedl)
-!   - výjimka:   @@||domena.tld^
-!   - komentář:  řádky začínající ! nebo #
-! Každá položka níže má svůj komentář na řádku nad pravidlem.
-
-! Roblox (původně v Hry ve vašem seznamu)
+! ===== Roblox =====
 ||rbxapi.com^
-! Roblox (původně v Hry ve vašem seznamu)
 ||rbxasset.com^
-! Roblox (původně v Hry ve vašem seznamu)
 ||rbxassetid.com^
-! Roblox (původně v Hry ve vašem seznamu)
 ||rbxcdn.com^
-! Roblox (původně v Hry ve vašem seznamu)
 ||rbxcdn.net^
-! Roblox (původně v Hry ve vašem seznamu)
 ||rbxcloud.com^
-! Roblox (původně v Hry ve vašem seznamu)
 ||rbxdev.com^
-! Roblox (původně v Hry ve vašem seznamu)
 ||roblox.com^
-! Roblox (původně v Hry ve vašem seznamu)
 ||roblox.qq.com^
-! Wargaming / WoT / WoWS (původně v Hry ve vašem seznamu)
+
+! ===== Wargaming (World of Tanks, World of Warships, WoT Blitz) =====
 ||wargaming.com^
-! Wargaming / WoT / WoWS (původně v Hry ve vašem seznamu)
 ||wargaming.net^
-! Wargaming / WoT / WoWS (původně v Hry ve vašem seznamu)
-||wgc-external-<region>.wargaming.net^
-! Wargaming / WoT / WoWS (původně v Hry ve vašem seznamu)
 ||wgcdn.co^
-! Wargaming / WoT / WoWS (původně v Hry ve vašem seznamu)
 ||worldoftanks.com^
-! Wargaming / WoT / WoWS (původně v Hry ve vašem seznamu)
 ||worldoftanks.eu^
-! Wargaming / WoT / WoWS (původně v Hry ve vašem seznamu)
 ||worldofwarships.com^
-! Wargaming / WoT / WoWS (původně v Hry ve vašem seznamu)
 ||wotblitz.com^
-! Wargaming / WoT / WoWS (původně v Hry ve vašem seznamu)
 ||wotpub.com^
 
-! ================================
-! Gaijin Entertainment (War Thunder a další hry stejné firmy)
-! ================================
-
-! Gaijin Entertainment - firemní web
+! ===== Gaijin Entertainment =====
+! firemní web
 ||gaijinent.com^
-! Gaijin Entertainment - účty, launcher, obchod, CDN (store., community., support., my., cdn. atd.)
+! účty, launcher, obchod, CDN
 ||gaijin.net^
-! War Thunder (Gaijin Entertainment)
+! War Thunder
 ||warthunder.com^
-! Crossout (Gaijin Entertainment / Targem Games)
+! Crossout
 ||crossout.net^
-! Enlisted (Gaijin Entertainment)
+! Enlisted
 ||enlisted.net^
-! Star Conflict (Gaijin Entertainment)
+! Star Conflict
 ||star-conflict.com^
-! CRSED: Cuisine Royale (Gaijin Entertainment)
+! CRSED: Cuisine Royale
 ||crsed.net^
-! Active Matter (Gaijin Entertainment)
+! Active Matter
 ||activematter.game^

@@ -1,18 +1,10 @@
-# CZ+SK-filtr_blokovani_cz-whitelist.txt
-# VERZE 2025-05-11 12:00
-# 
-#
-# WEB: https://blokovani.cz
-#
-#
-# STAŽENÍ NA:
-# https://raw.githubusercontent.com/robertkroupa/blokovani_cz/refs/heads/main/CZSK-filtr_blokovani_cz-(whitelist).txt
+! Title: CZ+SK-filtr_blokovani_cz (whitelist)
+! Description: Výjimky z blokování.
+! Version: 2026-12-19 13:15
+! Homepage: https://blokovani.cz
+! Download: https://raw.githubusercontent.com/robertkroupa/blokovani_cz/refs/heads/main/CZSK-filtr_blokovani_cz-(whitelist).txt
+! Syntax: AdBlock (AdGuard Home)
+!
 
-@@||challenges.cloudflare.com^Číst [](file:///d%3A/Data/GitHub/blokovani_cz/blokovani_cz-%28AntiVPN%29.txt#1-1), řádky 1 až 30
-
-Číst [](file:///d%3A/Data/GitHub/blokovani_cz/CZSK-filtr_blokovani_cz-%28whitelist%29.txt)
-
-Ve whitelistu (CZSK-filtr_blokovani_cz-(whitelist).txt.txt)) je aktuálně `@@||cloudflare.com^`, který povoluje **celou** doménu `cloudflare.com`.
-
-
+! Cloudflare Turnstile – ověřovací okna „Nejsem robot“ na webech
 @@||challenges.cloudflare.com^

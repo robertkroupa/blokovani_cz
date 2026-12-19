@@ -1,32 +1,22 @@
-# CZ+SK-filtr_blokovani_cz-(soukromé).txt
-# VERZE 2025-04-18 11:45
-# 
-#
-# WEB: https://blokovani.cz
-#
-#
-# STAŽENÍ NA:
-# https://raw.githubusercontent.com/robertkroupa/blokovani_cz/refs/heads/main/blokovani_cz-(soukrome).txt
+! Title: blokovani_cz (soukromé)
+! Description: Soukromé doplňky.
+! Version: 2026-12-19 13:15
+! Homepage: https://blokovani.cz
+! Download: https://raw.githubusercontent.com/robertkroupa/blokovani_cz/refs/heads/main/blokovani_cz-(soukrome).txt
+! Syntax: AdBlock (AdGuard Home)
+!
 
-! Soubor: blokovani_cz-(Soukrome).txt
-! Zdroj: konsolidace vašich 4 vstupních souborů (duplicitní položky odstraněny).
-! Syntaxe:
-!   - blokace:   ||domena.tld^   (nebo s cestou, pokud jste ji tak uvedl)
-!   - výjimka:   @@||domena.tld^
-!   - komentář:  řádky začínající ! nebo #
-! Každá položka níže má svůj komentář na řádku nad pravidlem.
-
-! Alza – cesty pro obrázky/bannery (původně v Obchody – Alza ve vašem seznamu)
+! ===== Alza – bannery =====
 ||cdn.alza.cz/Foto/ImgGalery/bannery^
-! Alza – cesty pro obrázky/bannery (původně v Obchody – Alza ve vašem seznamu)
 ||cdn.alza.cz/Styles/full/images^
-! STUN (VoIP) – položka z vašeho seznamu
+
+! ===== STUN servery (VoIP) =====
 ||stun.hitv.com^
-! STUN (VoIP) – položka z vašeho seznamu
 ||stun.internetcalls.com^
-! STUN (VoIP) – položka z vašeho seznamu
 ||stun.sipgate.com^
-! STUN (VoIP) – položka z vašeho seznamu
 ||stun.voipbuster.com^
-||Rayjump.com^
+
+! ===== Ostatní =====
+||rayjump.com^
+! zpětné DNS dotazy (PTR) pro IPv6
 ||ip6.arpa^
